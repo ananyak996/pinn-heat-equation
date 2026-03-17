@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+
+# PyTorch - DON'T upload trained models
+*.pt
+*.pth
+
+# Jupyter
+.ipynb_checkpoints
+
+# OS
+.DS_Store
+*.swp
+
+# IDE
+.vscode/
+.idea/
+
+# Results - Comment out if you want to upload plots
+# *.png
